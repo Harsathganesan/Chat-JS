@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIITM Chat App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <!-- Join Screen -->
+    <div class="screen join-screen active">
+      <div class="form">
+        <div class="app-logo">
+          <img src="img/NIITM_logo.jpg" alt="NIITM Logo">
+        </div>
+
+        <h2>NIITM MCA Chat</h2>
+        <div class="form-input">
+          <input type="text" id="student_id" placeholder="Enter Student ID">
+        </div>
+
+        <div class="form-input">
+          <button id="join-user">Join Chat</button>
+        </div>
+
+        <p id="error" style="color: red;"></p>
+      </div>
+    </div>
+
+    <!-- Chat Screen -->
+    <div class="screen chat">
+      <div class="header">
+        <div class="logo">MCA 2025–2027</div>
+        <div class="status" id="user-count">Online</div>
+        <button id="exit-chat">Exit</button>
+      </div>
+
+      <div class="messages"></div>
+
+      <div class="typebox">
+        
+        <button id="emoji-btn" title="Emoji">😊</button>
+
+        
+        <input type="text" id="message-input" placeholder="Type a message...">
+
+    
+        <button id="send-button">Send</button>
+
+       
+        <div id="emoji-picker" style="display: none;"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
